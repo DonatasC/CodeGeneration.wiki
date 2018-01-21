@@ -1,3 +1,11 @@
+## Transform XSD to eCore and GenModel
+1. In Eclipse: File -> New -> Project...
+1. Select Eclipse Modeling Framework -> EMF Project
+1. Specify project name
+1. In window "Select a Model Importer" choose "XML Schema"
+
+## BPMN example
+
     class Main {
         def static void main(String[] args) {
             val f = new Bpmn2ResourceFactoryImpl
