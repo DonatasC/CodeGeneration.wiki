@@ -4,6 +4,9 @@
 1. Specify project name
 1. In window "Select a Model Importer" choose "XML Schema"
 
+## Move GenModel from one project to the other
+1. Open .genmodel file and edit root element attribute modelDirectory. It should contain something like <projectRootDir>/emf-gen
+
 ## BPMN example
 
     class Main {
