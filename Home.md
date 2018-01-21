@@ -4,8 +4,11 @@
 1. Specify project name
 1. In window "Select a Model Importer" choose "XML Schema"
 
-## Move GenModel from one project to the other
-1. Open `.genmodel` file and edit root element attribute `modelDirectory`. It should contain something like `{projectRootDir}/emf-gen`
+## Moving eCore and GenModel files from one project to the other
+1. Open `.ecore` file and edit attribute `nsURI` of the root element to contain relative path to the XSD file.
+1. Open `.genmodel` file and:
+    1. edit root element attribute `modelDirectory`. It should contain something like `{projectRootDir}/emf-gen`
+    1. edit child element `<foreignModel>`. It should contain relative path to the XSD file.
 
 ## BPMN example
 
