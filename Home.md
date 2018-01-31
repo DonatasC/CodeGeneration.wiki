@@ -4,6 +4,8 @@
 1. Specify project name
 1. In window "Select a Model Importer" choose "XML Schema"
 
+## [[Generate eCore and GenModel from XSD]]
+
 ## Moving eCore and GenModel files from one project to the other
 1. Open `.ecore` file and edit attribute `nsURI` of the root element to contain relative path to the XSD file.
 1. Open `.genmodel` file and:
