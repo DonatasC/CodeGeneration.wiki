@@ -1,4 +1,4 @@
-## Transform XSD to eCore and GenModel
+## Manually transform XSD to eCore and GenModel
 1. In Eclipse: File -> New -> Project...
 1. Select Eclipse Modeling Framework -> EMF Project
 1. Specify project name
